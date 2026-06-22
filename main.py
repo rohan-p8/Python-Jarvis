@@ -6,7 +6,11 @@ import pyttsx3
 
 
 recognizer = sr.Recognizer()
+engine = pyttsx3.init()
 
+
+def speak(text):
+    engine.say(text)
 
 
 
