@@ -14,7 +14,14 @@ def speak(text):
     engine.runAndWait()
 
 def processCommand(c):
-    print(c)
+    if "open google" in c.lower():
+        webbrowser.open("https://google.com")
+    elif "open facebook" in c.lower():
+        webbrowser.open("https://facebook.com")
+    elif "open youtube" in c.lower():
+        webbrowser.open("https://youtbe.com")
+    elif "open instagram" in c.lower():
+        webbrowser.open("https://instagramcom")
     pass
 
 
@@ -28,7 +35,7 @@ if __name__ == "__main__":
         r = sr.Recognizer()
         with sr.Microphone() as source:
             print("Listnening....")
-            audio = r.listen(source, timeout=2, phrase_time_limit=1)
+            audio = r.listen(source, phrase_time_limit=1)
 
 
         print("recognizing...")
@@ -44,6 +51,7 @@ if __name__ == "__main__":
                     print("Jarvis Active...")
                     audio = r.listen(source)
                     command = r.recognize_google(audio)
+
 
                     processCommand(command)
 
