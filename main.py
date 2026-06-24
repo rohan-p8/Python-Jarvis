@@ -20,11 +20,11 @@ def processCommand(c):
     elif "open facebook" in c.lower():
         webbrowser.open("https://facebook.com")
     elif "open youtube" in c.lower():
-        webbrowser.open("https://youtbe.com")
+        webbrowser.open("https://youtube.com")
     elif "open instagram" in c.lower():
-        webbrowser.open("https://instagramcom")
-    elif "open linkdin" in c.lower():
-        webbrowser.open("https://linkdin.com")
+        webbrowser.open("https://instagram.com")
+    elif "open linkedin" in c.lower():
+        webbrowser.open("https://linkedin.com")
     pass
 
 
@@ -46,7 +46,7 @@ if __name__ == "__main__":
         #recognize speech using google recognizer
         try:
             word = r.recognize_google(audio)
-            if(word.lower == "jarvis"):
+            if(word.lower() == "jarvis"):
                 speak("Ya")
 
                 #Listen for command
@@ -60,4 +60,4 @@ if __name__ == "__main__":
 
 
         except Exception as e:
-            print("Error;{0}".format)
+            print("Error;{0}".format(e))
