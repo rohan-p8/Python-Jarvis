@@ -3,7 +3,7 @@ import webbrowser
 import pyttsx3
 import musicLibrary
 
-#pip install pocketsphinx
+#pip install pocketsphinx 
 
 
 recognizer = sr.Recognizer()
@@ -23,6 +23,8 @@ def processCommand(c):
         webbrowser.open("https://youtbe.com")
     elif "open instagram" in c.lower():
         webbrowser.open("https://instagramcom")
+    elif "open linkdin" in c.lower():
+        webbrowser.open("https://linkdin.com")
     pass
 
 
